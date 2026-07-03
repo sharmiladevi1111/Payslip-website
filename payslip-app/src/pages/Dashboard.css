@@ -1,0 +1,150 @@
+.dashboard {
+  padding: 40px 24px 64px;
+}
+
+.dashboard h1 {
+  font-size: 22px;
+  margin: 0 0 4px;
+}
+
+.dashboard__name {
+  color: var(--blue-600);
+}
+
+.dashboard__subtitle {
+  color: var(--text-muted);
+  margin: 0 0 26px;
+}
+
+.dashboard__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.stat-card {
+  padding: 20px;
+}
+
+.stat-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--text-muted);
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.stat-card__value {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.stat-card__sub {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--text-faint);
+}
+
+.recent-payslips {
+  padding: 24px 26px;
+}
+
+.recent-payslips__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.recent-payslips__header h2 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.recent-payslips__header a {
+  color: var(--blue-600);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.recent-payslips__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.recent-payslips__list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px 18px;
+}
+
+.recent-payslips__period {
+  font-weight: 500;
+  margin: 0 0 4px;
+}
+
+.recent-payslips__meta {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.recent-payslips__right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.recent-payslips__amount {
+  font-weight: 700;
+  color: var(--blue-600);
+}
+
+.badge {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.badge--paid {
+  background: #E4F7EA;
+  color: var(--green-700);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-muted);
+}
+
+.empty-state p {
+  margin: 0 0 16px;
+}
+
+@media (max-width: 900px) {
+  .dashboard__stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .dashboard__stats {
+    grid-template-columns: 1fr;
+  }
+  .recent-payslips__list li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

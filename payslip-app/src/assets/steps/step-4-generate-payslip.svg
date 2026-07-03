@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#1F3C40"/>
+  <rect x="40" y="40" width="320" height="220" rx="12" fill="#2C4E52"/>
+
+  <!-- monitor on desk (top-down style) -->
+  <rect x="130" y="90" width="150" height="100" rx="6" fill="#12262A"/>
+  <rect x="140" y="98" width="130" height="80" rx="2" fill="#F7F9FC"/>
+  <rect x="150" y="108" width="80" height="7" rx="2" fill="#2A61BA"/>
+  <rect x="150" y="122" width="100" height="5" rx="2" fill="#CBD5E1"/>
+  <rect x="150" y="134" width="100" height="5" rx="2" fill="#CBD5E1"/>
+  <rect x="150" y="150" width="100" height="20" rx="4" fill="#E4F7EA"/>
+  <rect x="150" y="150" width="100" height="20" rx="4" fill="none" stroke="#1AA34A" stroke-width="1.5"/>
+
+  <!-- clock -->
+  <circle cx="90" cy="120" r="26" fill="#F4D9C3" stroke="#fff" stroke-width="3"/>
+  <line x1="90" y1="120" x2="90" y2="104" stroke="#25404A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="90" y1="120" x2="102" y2="124" stroke="#25404A" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- coffee cup -->
+  <g>
+    <rect x="290" y="130" width="34" height="40" rx="6" fill="#fff"/>
+    <path d="M324 138h10a10 10 0 0 1 0 20h-10" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M296 122c2-6 8-6 10 0M310 122c2-6 8-6 10 0" stroke="#E8A317" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- keyboard -->
+  <rect x="130" y="205" width="150" height="24" rx="4" fill="#12262A"/>
+  <g fill="#4C6C71">
+    <rect x="138" y="210" width="10" height="8" rx="1"/>
+    <rect x="152" y="210" width="10" height="8" rx="1"/>
+    <rect x="166" y="210" width="10" height="8" rx="1"/>
+    <rect x="180" y="210" width="10" height="8" rx="1"/>
+    <rect x="194" y="210" width="10" height="8" rx="1"/>
+    <rect x="208" y="210" width="10" height="8" rx="1"/>
+    <rect x="222" y="210" width="10" height="8" rx="1"/>
+    <rect x="236" y="210" width="10" height="8" rx="1"/>
+    <rect x="250" y="210" width="10" height="8" rx="1"/>
+    <rect x="264" y="210" width="10" height="8" rx="1"/>
+  </g>
+
+  <g fill="#fff" opacity="0.3">
+    <circle cx="330" cy="60" r="5"/>
+    <circle cx="60" cy="230" r="5"/>
+  </g>
+</svg>

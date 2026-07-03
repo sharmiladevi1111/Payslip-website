@@ -1,0 +1,129 @@
+.preview-page {
+  padding: 34px 24px 64px;
+  max-width: 760px;
+}
+
+.preview-banner {
+  background: var(--blue-50);
+  color: var(--blue-700);
+  font-weight: 700;
+  padding: 14px 20px;
+  margin-bottom: 18px;
+  border: none;
+}
+
+.payslip-doc {
+  padding: 32px 34px;
+  margin-bottom: 22px;
+}
+
+.payslip-doc__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.payslip-doc__company {
+  font-weight: 700;
+  margin: 0;
+  font-size: 16px;
+}
+
+.payslip-doc__address {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.payslip-doc hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 18px 0;
+}
+
+.payslip-doc h3 {
+  font-size: 14px;
+  margin: 0 0 14px;
+}
+
+.payslip-doc__grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  row-gap: 10px;
+  margin: 0;
+}
+
+.payslip-doc__grid dt {
+  color: var(--text-muted);
+  font-size: 13.5px;
+  font-weight: 400;
+}
+
+.payslip-doc__grid dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 500;
+  font-size: 13.5px;
+}
+
+.payslip-doc__total {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  margin-top: 12px;
+  padding-top: 12px;
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+.payslip-doc__netpay {
+  display: flex;
+  justify-content: space-between;
+  background: var(--green-600);
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 16px 20px;
+  border-radius: var(--radius-sm);
+  margin: 22px 0 12px;
+}
+
+.payslip-doc__footnote {
+  text-align: center;
+  color: var(--text-faint);
+  font-size: 12px;
+  margin: 0;
+}
+
+.preview-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.preview-empty {
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  color: var(--text-muted);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .payslip-doc, .payslip-doc * {
+    visibility: visible;
+  }
+  .payslip-doc {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none;
+    border: none;
+  }
+}

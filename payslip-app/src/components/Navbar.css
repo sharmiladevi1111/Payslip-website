@@ -1,0 +1,84 @@
+.navbar {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbar__inner {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex: 1;
+}
+
+.navbar__link {
+  font-size: 14.5px;
+  color: var(--text);
+  padding: 6px 0;
+  position: relative;
+}
+
+.navbar__link.is-active {
+  color: var(--blue-600);
+  font-weight: 500;
+}
+
+.navbar__link.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -22px;
+  height: 2px;
+  background: var(--blue-600);
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar__avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  background: var(--bg);
+}
+
+.navbar__avatar:hover {
+  color: var(--blue-600);
+}
+
+.navbar__login {
+  padding: 9px 22px;
+}
+
+@media (max-width: 860px) {
+  .navbar__links {
+    display: none;
+  }
+}

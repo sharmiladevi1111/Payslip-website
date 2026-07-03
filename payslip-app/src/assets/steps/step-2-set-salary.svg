@@ -1,0 +1,34 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#25404A"/>
+  <ellipse cx="200" cy="245" rx="130" ry="14" fill="#1B3038" opacity="0.7"/>
+
+  <!-- control panel -->
+  <rect x="90" y="120" width="220" height="90" rx="10" fill="#324F59"/>
+  <circle cx="150" cy="165" r="28" fill="#F4D9C3" stroke="#E8C4A2" stroke-width="3"/>
+  <circle cx="150" cy="165" r="4" fill="#25404A"/>
+  <rect x="148" y="140" width="4" height="16" fill="#25404A"/>
+
+  <circle cx="250" cy="165" r="28" fill="#E9B84F" stroke="#D3A23B" stroke-width="3"/>
+  <circle cx="250" cy="165" r="4" fill="#25404A"/>
+  <rect x="248" y="145" width="4" height="14" fill="#25404A" transform="rotate(35 250 165)"/>
+
+  <rect x="110" y="200" width="60" height="6" rx="3" fill="#7C99A3"/>
+  <rect x="230" y="200" width="60" height="6" rx="3" fill="#7C99A3"/>
+
+  <!-- hand adjusting dial -->
+  <g fill="#C88B5E">
+    <path d="M235 150c8-10 20-14 30-8 8 5 10 14 6 22l-14 18-30-14 8-18Z"/>
+  </g>
+  <g fill="#E7A97A">
+    <rect x="255" y="132" width="9" height="18" rx="4" transform="rotate(-18 259 141)"/>
+    <rect x="267" y="128" width="9" height="20" rx="4" transform="rotate(-8 271 138)"/>
+    <rect x="279" y="132" width="9" height="18" rx="4" transform="rotate(6 283 141)"/>
+  </g>
+
+  <g fill="#fff" opacity="0.4">
+    <circle cx="60" cy="70" r="5"/>
+    <circle cx="340" cy="60" r="5"/>
+    <circle cx="320" cy="240" r="5"/>
+    <circle cx="70" cy="230" r="4"/>
+  </g>
+</svg>

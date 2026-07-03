@@ -1,0 +1,263 @@
+.hero {
+  background: linear-gradient(135deg, var(--blue-600), var(--blue-700));
+  color: #fff;
+  padding: 64px 0;
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero__copy h1 {
+  font-size: 40px;
+  line-height: 1.15;
+  margin: 0 0 16px;
+  font-weight: 900;
+}
+
+.hero__copy p {
+  font-size: 16px;
+  opacity: 0.9;
+  max-width: 460px;
+  margin: 0 0 28px;
+}
+
+.hero__art img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.section {
+  padding: 56px 24px;
+}
+
+.section__title {
+  font-size: 26px;
+  margin: 0 0 8px;
+}
+
+.section__title.center {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.section__subtitle {
+  color: var(--text-muted);
+  margin: 0 0 28px;
+}
+
+/* Features: whole block wrapped in a bordered panel, per prototype */
+.features-panel {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 32px 28px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.feature-card {
+  background: #F5F7FB;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 22px;
+  box-shadow: 0 2px 0 rgba(23, 34, 59, 0.04);
+}
+
+.feature-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  color: var(--blue-600);
+  margin-bottom: 14px;
+}
+
+.feature-card h3 {
+  font-size: 15.5px;
+  margin: 0 0 6px;
+}
+
+.feature-card p {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.steps__heading {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 8px 0 30px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.step-card__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+.step-card h4 {
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.step-card p {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Pricing */
+.pricing__title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 400;
+  color: #333;
+  margin: 0 0 32px;
+  text-transform: lowercase;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.plan-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.plan-card--amber {
+  background: #FBE29A;
+  border-color: #F0CE6E;
+}
+
+.plan-card--pink {
+  background: #E0359B;
+  color: #fff;
+  border: none;
+}
+
+.plan-card h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.plan-card--plain .plan-card__price {
+  color: var(--blue-600);
+}
+
+.plan-card__price {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+.plan-card--amber .plan-card__price {
+  color: #B9791A;
+}
+
+.plan-card__price span {
+  font-size: 13px;
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.plan-card__tagline {
+  font-size: 13.5px;
+  margin: 0 0 16px;
+  color: var(--text-muted);
+}
+
+.plan-card--pink .plan-card__tagline {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13.5px;
+  text-align: left;
+}
+
+.plan-card ul li {
+  padding-left: 16px;
+  position: relative;
+  color: var(--text);
+}
+
+.plan-card ul li::before {
+  content: '\2022';
+  position: absolute;
+  left: 0;
+  color: var(--text-muted);
+}
+
+.plan-card--pink ul li,
+.plan-card--pink ul li::before {
+  color: #fff;
+}
+
+.plan-card__cta {
+  text-align: center;
+}
+
+.plan-card__cta--plain {
+  background: var(--blue-600);
+  color: #fff;
+}
+
+.plan-card__cta--amber {
+  background: #D98E12;
+  color: #fff;
+}
+
+.plan-card__cta--pink {
+  background: #7A1350;
+  color: #fff;
+}
+
+@media (max-width: 960px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+}

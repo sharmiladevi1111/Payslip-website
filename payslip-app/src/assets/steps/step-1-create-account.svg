@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F4D9C3"/>
+  <ellipse cx="200" cy="235" rx="120" ry="14" fill="#E8C4A2" opacity="0.6"/>
+
+  <!-- laptop -->
+  <g>
+    <rect x="120" y="110" width="160" height="100" rx="6" fill="#2B2B2B"/>
+    <rect x="130" y="118" width="140" height="80" rx="2" fill="#F7F9FC"/>
+    <rect x="140" y="128" width="90" height="8" rx="2" fill="#2A61BA"/>
+    <rect x="140" y="144" width="110" height="5" rx="2" fill="#CBD5E1"/>
+    <rect x="140" y="156" width="110" height="5" rx="2" fill="#CBD5E1"/>
+    <rect x="140" y="168" width="70" height="5" rx="2" fill="#CBD5E1"/>
+    <path d="M100 210h200l14 24H86l14-24Z" fill="#3A3A3A"/>
+  </g>
+
+  <!-- typing hands -->
+  <g fill="#C88B5E">
+    <path d="M150 208c-4-18 6-30 20-30 6 0 10 4 12 10l4 20h-36Z"/>
+    <path d="M250 208c4-18-6-30-20-30-6 0-10 4-12 10l-4 20h36Z"/>
+  </g>
+  <g fill="#E7A97A">
+    <rect x="152" y="196" width="9" height="16" rx="4"/>
+    <rect x="164" y="190" width="9" height="20" rx="4"/>
+    <rect x="176" y="192" width="9" height="18" rx="4"/>
+    <rect x="227" y="192" width="9" height="18" rx="4"/>
+    <rect x="239" y="190" width="9" height="20" rx="4"/>
+    <rect x="251" y="196" width="9" height="16" rx="4"/>
+  </g>
+
+  <!-- decorative dots -->
+  <g fill="#fff" opacity="0.55">
+    <circle cx="70" cy="60" r="6"/>
+    <circle cx="330" cy="80" r="4"/>
+    <circle cx="90" cy="250" r="4"/>
+    <circle cx="320" cy="230" r="6"/>
+  </g>
+</svg>

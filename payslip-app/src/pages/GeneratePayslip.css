@@ -1,0 +1,46 @@
+.generate-page {
+  padding: 34px 24px 64px;
+  max-width: 720px;
+}
+
+.form-section {
+  border: 1px solid var(--border);
+  padding: 24px 26px;
+  margin: 0 0 20px;
+}
+
+.form-section legend {
+  font-weight: 700;
+  font-size: 15px;
+  padding: 0 4px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.generating {
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+.generating__spinner {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 5px solid var(--border);
+  border-top-color: var(--blue-600);
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
